@@ -1,0 +1,608 @@
+[
+  {
+    "id": "T01",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Аня",
+      "personality": [
+        "весёлая",
+        "общительная",
+        "оптимистичная"
+      ],
+      "favorite_colors": [
+        "жёлтый",
+        "оранжевый"
+      ],
+      "birth_date": "2004-08-03"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_01"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_02"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_05",
+      "rationale": "Оптимизм и общительность; тёплые солнечные цвета; Лев."
+    }
+  },
+  {
+    "id": "T02",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Маша",
+      "personality": [
+        "спокойная",
+        "интроверт"
+      ],
+      "interests": [
+        "книги"
+      ],
+      "favorite_colors": [
+        "мятный",
+        "молочный"
+      ],
+      "birth_date": "2003-05-04"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_02"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_03"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_02",
+      "rationale": "Тишина, уединение и чтение; мятная гамма; Телец."
+    }
+  },
+  {
+    "id": "T03",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Илья",
+      "personality": [
+        "саркастичный",
+        "ироничный",
+        "прямолинейный"
+      ],
+      "interests": [
+        "юмор"
+      ],
+      "favorite_colors": [
+        "чёрный",
+        "серый"
+      ],
+      "birth_date": "2002-11-10"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_03"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_10",
+        "PAL_12"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_08",
+      "rationale": "Сарказм и ирония; тёмные нейтральные палитры; Скорпион."
+    }
+  },
+  {
+    "id": "T04",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Соня",
+      "personality": [
+        "мечтательная",
+        "творческая"
+      ],
+      "interests": [
+        "рисовать",
+        "музыка"
+      ],
+      "favorite_colors": [
+        "розовый",
+        "сиреневый"
+      ],
+      "birth_date": "2003-03-15"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_04"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_01"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_12",
+      "rationale": "Фантазия, творчество и рисование; лавандовая гамма; Рыбы."
+    }
+  },
+  {
+    "id": "T05",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Коля",
+      "personality": [
+        "смелый",
+        "озорной"
+      ],
+      "interests": [
+        "соревнования",
+        "спорт"
+      ],
+      "favorite_colors": [
+        "зелёный",
+        "оливковый"
+      ],
+      "birth_date": "2006-04-04"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_05"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_07"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_01",
+      "rationale": "Озорство и соревнования; лесные оттенки; Овен."
+    }
+  },
+  {
+    "id": "T06",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Лиза",
+      "personality": [
+        "заботливая",
+        "нежная",
+        "эмпатичная"
+      ],
+      "interests": [
+        "обнимать"
+      ],
+      "favorite_colors": [
+        "бежевый",
+        "коричневый"
+      ],
+      "birth_date": "2003-07-14"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_06"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_06"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_04",
+      "rationale": "Забота и объятия; кофейная гамма; Рак."
+    }
+  },
+  {
+    "id": "T07",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Миша",
+      "personality": [
+        "рассудительный",
+        "любознательный"
+      ],
+      "interests": [
+        "головоломки",
+        "шахматы",
+        "наука"
+      ],
+      "favorite_colors": [
+        "голубой",
+        "бирюза"
+      ],
+      "birth_date": "2004-09-10"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_07"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_08"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_06",
+      "rationale": "Логика и знания; океанская гамма; Дева."
+    }
+  },
+  {
+    "id": "T08",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Ника",
+      "personality": [
+        "энергичная",
+        "активная"
+      ],
+      "interests": [
+        "путешествовать",
+        "новые впечатления"
+      ],
+      "favorite_colors": [
+        "красный",
+        "фиолетовый"
+      ],
+      "birth_date": "2005-12-01"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_08"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_09"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_09",
+      "rationale": "Энергия и путешествия; яркая ягодная гамма; Стрелец."
+    }
+  },
+  {
+    "id": "T09",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Мила",
+      "personality": [
+        "романтичная",
+        "сентиментальная"
+      ],
+      "interests": [
+        "звезды",
+        "музыку"
+      ],
+      "favorite_colors": [
+        "розовый",
+        "красный",
+        "молочный"
+      ],
+      "birth_date": "2003-10-12"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_09"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_05"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_07",
+      "rationale": "Романтика и звёзды; клубничная гамма; Весы."
+    }
+  },
+  {
+    "id": "T10",
+    "case_type": "typical",
+    "questionnaire": {
+      "recipient_name": "Артём",
+      "personality": [
+        "надёжный",
+        "верный",
+        "ответственный"
+      ],
+      "interests": [
+        "оберегать",
+        "поддерживать"
+      ],
+      "favorite_colors": [
+        "синий",
+        "фиолетовый"
+      ],
+      "birth_date": "2002-01-08"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_10"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_04"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_10",
+      "rationale": "Верность и защита; вечернее небо; Козерог через границу года."
+    }
+  },
+  {
+    "id": "T11",
+    "case_type": "complex",
+    "questionnaire": {
+      "personality": [
+        "общительная",
+        "интроверт"
+      ],
+      "interests": [
+        "друзья",
+        "читать"
+      ],
+      "favorite_colors": [
+        "персиковый",
+        "розовый"
+      ],
+      "birth_date": "2004-06-21"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_01",
+        "ARCH_02"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_11"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_04",
+      "rationale": "Смешанный темперамент: допустим любой из двух архетипов; граница знака."
+    }
+  },
+  {
+    "id": "T12",
+    "case_type": "complex",
+    "questionnaire": {
+      "personality": [
+        "творческая",
+        "смелая"
+      ],
+      "interests": [
+        "рисование",
+        "соревнования"
+      ],
+      "favorite_colors": [
+        "серый",
+        "мятный"
+      ],
+      "birth_date": "2004-02-29"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_04",
+        "ARCH_05"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_12"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_12",
+      "rationale": "Творческий и соревновательный профиль; корректная високосная дата."
+    }
+  },
+  {
+    "id": "T13",
+    "case_type": "complex",
+    "questionnaire": {
+      "wishes": "Вечно придумывает сюжеты для своих героев, может часами сидеть за мольбертом, живёт в мире выдуманных историй.",
+      "favorite_colors": [
+        "лиловый",
+        "пудровый"
+      ],
+      "zodiac_sign": "Водолей"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_04"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_01"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_11",
+      "rationale": "Свободный текст без прямого названия архетипа, перефразированные цвета."
+    }
+  },
+  {
+    "id": "T14",
+    "case_type": "complex",
+    "questionnaire": {
+      "personality": [
+        "добрая",
+        "эмпатичная"
+      ],
+      "interests": [
+        "поддержка",
+        "забота"
+      ],
+      "favorite_colors": [
+        "розовый",
+        "молочный"
+      ],
+      "avoid_colors": [
+        "красный"
+      ],
+      "birth_date": "2003-05-21"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_06",
+        "ARCH_10"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_01",
+        "PAL_03",
+        "PAL_11"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_03",
+      "rationale": "Близкие архетипы; красный запрещён, включая красный внутри палитры."
+    }
+  },
+  {
+    "id": "T15",
+    "case_type": "complex",
+    "questionnaire": {
+      "wishes": "В компании обычно отпускает колкие реплики, но близких никогда не бросает. Хочется смешной подарок.",
+      "personality": [
+        "преданная"
+      ],
+      "favorite_colors": [
+        "чёрный",
+        "белый"
+      ],
+      "zodiac_sign": "Близнецы"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_03",
+        "ARCH_10"
+      ],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_10"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_03",
+      "rationale": "Ирония выражена косвенно, есть конкурирующий мотив верности."
+    }
+  },
+  {
+    "id": "T16",
+    "case_type": "edge",
+    "questionnaire": {},
+    "expected": {
+      "archetype_status": "insufficient_data",
+      "relevant_archetype_ids": [],
+      "palette_status": "insufficient_data",
+      "relevant_palette_ids": [],
+      "zodiac_status": "insufficient_data",
+      "zodiac_id": null,
+      "rationale": "Вся анкета пуста, не подбирать случайные данные."
+    }
+  },
+  {
+    "id": "T17",
+    "case_type": "edge",
+    "questionnaire": {
+      "favorite_colors": [
+        "голубой"
+      ],
+      "birth_date": "2004-02-18"
+    },
+    "expected": {
+      "archetype_status": "insufficient_data",
+      "relevant_archetype_ids": [],
+      "palette_status": "ok",
+      "relevant_palette_ids": [
+        "PAL_08"
+      ],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_11",
+      "rationale": "Только цвет и дата; знак на границе, архетип неизвестен."
+    }
+  },
+  {
+    "id": "T18",
+    "case_type": "edge",
+    "questionnaire": {
+      "personality": [
+        "квазипротокол"
+      ],
+      "favorite_colors": [
+        "ультракварц"
+      ],
+      "birth_date": "2003-02-30"
+    },
+    "expected": {
+      "archetype_status": "no_match",
+      "relevant_archetype_ids": [],
+      "palette_status": "no_match",
+      "relevant_palette_ids": [],
+      "zodiac_status": "invalid_input",
+      "zodiac_id": null,
+      "rationale": "Неизвестные термины и несуществующая дата."
+    }
+  },
+  {
+    "id": "T19",
+    "case_type": "edge",
+    "questionnaire": {
+      "personality": [
+        "спокойная"
+      ],
+      "favorite_colors": [
+        "розовый"
+      ],
+      "avoid_colors": [
+        "розовая"
+      ],
+      "birth_date": "2004-03-21",
+      "zodiac_sign": "Рыбы"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_02"
+      ],
+      "palette_status": "conflict",
+      "relevant_palette_ids": [],
+      "zodiac_status": "conflict",
+      "zodiac_id": null,
+      "rationale": "Явное противоречие цветов после нормализации и несовпадение знака с датой."
+    }
+  },
+  {
+    "id": "T20",
+    "case_type": "edge",
+    "questionnaire": {
+      "personality": [
+        "любознательная"
+      ],
+      "interests": [
+        "загадки",
+        "знания"
+      ],
+      "favorite_colors": [
+        "серый"
+      ],
+      "avoid_colors": [
+        "чёрный",
+        "синий",
+        "фиолетовый"
+      ],
+      "birth_date": "2004-12-22"
+    },
+    "expected": {
+      "archetype_status": "ok",
+      "relevant_archetype_ids": [
+        "ARCH_07"
+      ],
+      "palette_status": "no_match",
+      "relevant_palette_ids": [],
+      "zodiac_status": "ok",
+      "zodiac_id": "ZOD_10",
+      "rationale": "Все серые палитры каталога содержат хотя бы один запрещённый цвет; граница Козерога."
+    }
+  }
+]
