@@ -1,0 +1,1853 @@
+{
+  "method": "TF-IDF + cosine similarity + deterministic rules",
+  "top_k": 3,
+  "scikit_learn_version": "1.8.0",
+  "case_count": 20,
+  "case_types": {
+    "typical": 10,
+    "complex": 5,
+    "edge": 5
+  },
+  "metrics": {
+    "archetype_hit_rate_at_3": {
+      "passed": 16,
+      "total": 17,
+      "value": 0.941176
+    },
+    "palette_hit_rate_at_3": {
+      "passed": 16,
+      "total": 16,
+      "value": 1.0
+    },
+    "archetype_absence_correct": {
+      "passed": 3,
+      "total": 3,
+      "value": 1.0
+    },
+    "palette_absence_correct": {
+      "passed": 4,
+      "total": 4,
+      "value": 1.0
+    },
+    "zodiac_correct": {
+      "passed": 20,
+      "total": 20,
+      "value": 1.0
+    },
+    "compatibility_and_structure": {
+      "passed": 20,
+      "total": 20,
+      "value": 1.0
+    },
+    "all_case_expectations": {
+      "passed": 19,
+      "total": 20,
+      "value": 0.95
+    }
+  },
+  "by_case_type": {
+    "complex": {
+      "archetype_hit_rate_at_3": {
+        "passed": 4,
+        "total": 5,
+        "value": 0.8
+      },
+      "all_case_expectations": {
+        "passed": 4,
+        "total": 5,
+        "value": 0.8
+      }
+    },
+    "edge": {
+      "archetype_hit_rate_at_3": {
+        "passed": 2,
+        "total": 2,
+        "value": 1.0
+      },
+      "all_case_expectations": {
+        "passed": 5,
+        "total": 5,
+        "value": 1.0
+      }
+    },
+    "typical": {
+      "archetype_hit_rate_at_3": {
+        "passed": 10,
+        "total": 10,
+        "value": 1.0
+      },
+      "all_case_expectations": {
+        "passed": 10,
+        "total": 10,
+        "value": 1.0
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Аня",
+        "personality": [
+          "весёлая",
+          "общительная",
+          "оптимистичная"
+        ],
+        "favorite_colors": [
+          "жёлтый",
+          "оранжевый"
+        ],
+        "birth_date": "2004-08-03"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_01"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_02"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_05",
+        "rationale": "Оптимизм и общительность; тёплые солнечные цвета; Лев."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_01"
+        ],
+        "archetype_names": [
+          "Солнечный"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_02",
+          "PAL_11"
+        ],
+        "palette_names": [
+          "Солнечный абрикос",
+          "Персиковый рассвет"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_05"
+        ],
+        "queries": {
+          "archetype": "радость общительность оптимизм",
+          "superpower": "радость общительность оптимизм",
+          "palette": "желтый оранжевый",
+          "eye_color": "желтый оранжевый",
+          "appearance_detail": "радость общительность оптимизм"
+        },
+        "archetype_scores": [
+          0.500019
+        ],
+        "palette_scores": [
+          0.4111,
+          0.121011
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T02",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Маша",
+        "personality": [
+          "спокойная",
+          "интроверт"
+        ],
+        "interests": [
+          "книги"
+        ],
+        "favorite_colors": [
+          "мятный",
+          "молочный"
+        ],
+        "birth_date": "2003-05-04"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_02"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_03"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_02",
+        "rationale": "Тишина, уединение и чтение; мятная гамма; Телец."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_02",
+          "ARCH_07",
+          "ARCH_10"
+        ],
+        "archetype_names": [
+          "Тихоня",
+          "Мудрец",
+          "Хранитель"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_03",
+          "PAL_12",
+          "PAL_05"
+        ],
+        "palette_names": [
+          "Мятный сад",
+          "Грозовая мята",
+          "Клубничное молоко"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_02"
+        ],
+        "queries": {
+          "archetype": "спокойствие интроверсия чтение",
+          "superpower": "спокойствие интроверсия чтение",
+          "palette": "мятный молочный",
+          "eye_color": "мятный молочный",
+          "appearance_detail": "спокойствие интроверсия чтение"
+        },
+        "archetype_scores": [
+          0.478241,
+          0.159587,
+          0.072654
+        ],
+        "palette_scores": [
+          0.432263,
+          0.333503,
+          0.210499
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T03",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Илья",
+        "personality": [
+          "саркастичный",
+          "ироничный",
+          "прямолинейный"
+        ],
+        "interests": [
+          "юмор"
+        ],
+        "favorite_colors": [
+          "чёрный",
+          "серый"
+        ],
+        "birth_date": "2002-11-10"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_03"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_10",
+          "PAL_12"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_08",
+        "rationale": "Сарказм и ирония; тёмные нейтральные палитры; Скорпион."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_03",
+          "ARCH_05",
+          "ARCH_01"
+        ],
+        "archetype_names": [
+          "Ворчун",
+          "Забияка",
+          "Солнечный"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_10",
+          "PAL_12",
+          "PAL_04"
+        ],
+        "palette_names": [
+          "Чёрно-белый характер",
+          "Грозовая мята",
+          "Вечернее небо"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_08"
+        ],
+        "queries": {
+          "archetype": "сарказм ирония прямолинейность юмор",
+          "superpower": "сарказм ирония прямолинейность юмор",
+          "palette": "черный серый",
+          "eye_color": "черный серый",
+          "appearance_detail": "сарказм ирония прямолинейность юмор"
+        },
+        "archetype_scores": [
+          0.547933,
+          0.061267,
+          0.057607
+        ],
+        "palette_scores": [
+          0.301808,
+          0.296871,
+          0.137837
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T04",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Соня",
+        "personality": [
+          "мечтательная",
+          "творческая"
+        ],
+        "interests": [
+          "рисовать",
+          "музыка"
+        ],
+        "favorite_colors": [
+          "розовый",
+          "сиреневый"
+        ],
+        "birth_date": "2003-03-15"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_04"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_01"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_12",
+        "rationale": "Фантазия, творчество и рисование; лавандовая гамма; Рыбы."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_04",
+          "ARCH_09",
+          "ARCH_06"
+        ],
+        "archetype_names": [
+          "Мечтатель",
+          "Романтик",
+          "Обнимака"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_01",
+          "PAL_05",
+          "PAL_09"
+        ],
+        "palette_names": [
+          "Лавандовое облако",
+          "Клубничное молоко",
+          "Ягодный взрыв"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_12"
+        ],
+        "queries": {
+          "archetype": "мечтательность творчество рисование музыка",
+          "superpower": "мечтательность творчество рисование музыка",
+          "palette": "розовый сиреневый",
+          "eye_color": "розовый сиреневый",
+          "appearance_detail": "мечтательность творчество рисование музыка"
+        },
+        "archetype_scores": [
+          0.606633,
+          0.066052,
+          0.032974
+        ],
+        "palette_scores": [
+          0.443188,
+          0.160627,
+          0.11203
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T05",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Коля",
+        "personality": [
+          "смелый",
+          "озорной"
+        ],
+        "interests": [
+          "соревнования",
+          "спорт"
+        ],
+        "favorite_colors": [
+          "зелёный",
+          "оливковый"
+        ],
+        "birth_date": "2006-04-04"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_05"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_07"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_01",
+        "rationale": "Озорство и соревнования; лесные оттенки; Овен."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_05",
+          "ARCH_08"
+        ],
+        "archetype_names": [
+          "Забияка",
+          "Непоседа"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_07",
+          "PAL_03"
+        ],
+        "palette_names": [
+          "Лесная тропа",
+          "Мятный сад"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_01"
+        ],
+        "queries": {
+          "archetype": "смелость озорство соревнования спорт",
+          "superpower": "смелость озорство соревнования спорт",
+          "palette": "зеленый оливковый",
+          "eye_color": "зеленый оливковый",
+          "appearance_detail": "смелость озорство соревнования спорт"
+        },
+        "archetype_scores": [
+          0.664193,
+          0.07253
+        ],
+        "palette_scores": [
+          0.398012,
+          0.164789
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T06",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Лиза",
+        "personality": [
+          "заботливая",
+          "нежная",
+          "эмпатичная"
+        ],
+        "interests": [
+          "обнимать"
+        ],
+        "favorite_colors": [
+          "бежевый",
+          "коричневый"
+        ],
+        "birth_date": "2003-07-14"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_06"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_06"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_04",
+        "rationale": "Забота и объятия; кофейная гамма; Рак."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_06",
+          "ARCH_10",
+          "ARCH_09"
+        ],
+        "archetype_names": [
+          "Обнимака",
+          "Хранитель",
+          "Романтик"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_06",
+          "PAL_07"
+        ],
+        "palette_names": [
+          "Кофейный плед",
+          "Лесная тропа"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_04"
+        ],
+        "queries": {
+          "archetype": "забота нежность эмпатия объятия",
+          "superpower": "забота нежность эмпатия объятия",
+          "palette": "бежевый коричневый",
+          "eye_color": "бежевый коричневый",
+          "appearance_detail": "забота нежность эмпатия объятия"
+        },
+        "archetype_scores": [
+          0.520242,
+          0.092557,
+          0.090343
+        ],
+        "palette_scores": [
+          0.343717,
+          0.168948
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T07",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Миша",
+        "personality": [
+          "рассудительный",
+          "любознательный"
+        ],
+        "interests": [
+          "головоломки",
+          "шахматы",
+          "наука"
+        ],
+        "favorite_colors": [
+          "голубой",
+          "бирюза"
+        ],
+        "birth_date": "2004-09-10"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_07"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_08"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_06",
+        "rationale": "Логика и знания; океанская гамма; Дева."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_07",
+          "ARCH_08",
+          "ARCH_04"
+        ],
+        "archetype_names": [
+          "Мудрец",
+          "Непоседа",
+          "Мечтатель"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_08"
+        ],
+        "palette_names": [
+          "Океанская пена"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_06"
+        ],
+        "queries": {
+          "archetype": "рассудительность любознательность загадки логика знания",
+          "superpower": "рассудительность любознательность загадки логика знания",
+          "palette": "голубой бирюзовый",
+          "eye_color": "голубой бирюзовый",
+          "appearance_detail": "рассудительность любознательность загадки логика знания"
+        },
+        "archetype_scores": [
+          0.677624,
+          0.056357,
+          0.028044
+        ],
+        "palette_scores": [
+          0.496214
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T08",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Ника",
+        "personality": [
+          "энергичная",
+          "активная"
+        ],
+        "interests": [
+          "путешествовать",
+          "новые впечатления"
+        ],
+        "favorite_colors": [
+          "красный",
+          "фиолетовый"
+        ],
+        "birth_date": "2005-12-01"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_08"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_09"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_09",
+        "rationale": "Энергия и путешествия; яркая ягодная гамма; Стрелец."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_08",
+          "ARCH_01"
+        ],
+        "archetype_names": [
+          "Непоседа",
+          "Солнечный"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_09",
+          "PAL_05",
+          "PAL_04"
+        ],
+        "palette_names": [
+          "Ягодный взрыв",
+          "Клубничное молоко",
+          "Вечернее небо"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_09"
+        ],
+        "queries": {
+          "archetype": "энергия активность путешествия новизна",
+          "superpower": "энергия активность путешествия новизна",
+          "palette": "красный фиолетовый",
+          "eye_color": "красный фиолетовый",
+          "appearance_detail": "энергия активность путешествия новизна"
+        },
+        "archetype_scores": [
+          0.557072,
+          0.173042
+        ],
+        "palette_scores": [
+          0.355023,
+          0.169676,
+          0.166658
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T09",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Мила",
+        "personality": [
+          "романтичная",
+          "сентиментальная"
+        ],
+        "interests": [
+          "звезды",
+          "музыку"
+        ],
+        "favorite_colors": [
+          "розовый",
+          "красный",
+          "молочный"
+        ],
+        "birth_date": "2003-10-12"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_09"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_05"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_07",
+        "rationale": "Романтика и звёзды; клубничная гамма; Весы."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_09",
+          "ARCH_04"
+        ],
+        "archetype_names": [
+          "Романтик",
+          "Мечтатель"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_05",
+          "PAL_09",
+          "PAL_01"
+        ],
+        "palette_names": [
+          "Клубничное молоко",
+          "Ягодный взрыв",
+          "Лавандовое облако"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_07"
+        ],
+        "queries": {
+          "archetype": "романтика сентиментальность звезды музыка",
+          "superpower": "романтика сентиментальность звезды музыка",
+          "palette": "розовый красный молочный",
+          "eye_color": "розовый красный молочный",
+          "appearance_detail": "романтика сентиментальность звезды музыка"
+        },
+        "archetype_scores": [
+          0.507853,
+          0.089497
+        ],
+        "palette_scores": [
+          0.617702,
+          0.18068,
+          0.14601
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T10",
+      "case_type": "typical",
+      "questionnaire": {
+        "recipient_name": "Артём",
+        "personality": [
+          "надёжный",
+          "верный",
+          "ответственный"
+        ],
+        "interests": [
+          "оберегать",
+          "поддерживать"
+        ],
+        "favorite_colors": [
+          "синий",
+          "фиолетовый"
+        ],
+        "birth_date": "2002-01-08"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_10"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_04"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_10",
+        "rationale": "Верность и защита; вечернее небо; Козерог через границу года."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_10",
+          "ARCH_06"
+        ],
+        "archetype_names": [
+          "Хранитель",
+          "Обнимака"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_04",
+          "PAL_09"
+        ],
+        "palette_names": [
+          "Вечернее небо",
+          "Ягодный взрыв"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_10"
+        ],
+        "queries": {
+          "archetype": "надежность верность надежность защита поддержка",
+          "superpower": "надежность верность надежность защита поддержка",
+          "palette": "синий фиолетовый",
+          "eye_color": "синий фиолетовый",
+          "appearance_detail": "надежность верность надежность защита поддержка"
+        },
+        "archetype_scores": [
+          0.524707,
+          0.096861
+        ],
+        "palette_scores": [
+          0.454072,
+          0.130304
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T11",
+      "case_type": "complex",
+      "questionnaire": {
+        "personality": [
+          "общительная",
+          "интроверт"
+        ],
+        "interests": [
+          "друзья",
+          "читать"
+        ],
+        "favorite_colors": [
+          "персиковый",
+          "розовый"
+        ],
+        "birth_date": "2004-06-21"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_01",
+          "ARCH_02"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_11"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_04",
+        "rationale": "Смешанный темперамент: допустим любой из двух архетипов; граница знака."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_01",
+          "ARCH_02",
+          "ARCH_07"
+        ],
+        "archetype_names": [
+          "Солнечный",
+          "Тихоня",
+          "Мудрец"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_11",
+          "PAL_05",
+          "PAL_02"
+        ],
+        "palette_names": [
+          "Персиковый рассвет",
+          "Клубничное молоко",
+          "Солнечный абрикос"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_04"
+        ],
+        "queries": {
+          "archetype": "общительность интроверсия дружба чтение",
+          "superpower": "общительность интроверсия дружба чтение",
+          "palette": "персиковый розовый",
+          "eye_color": "персиковый розовый",
+          "appearance_detail": "общительность интроверсия дружба чтение"
+        },
+        "archetype_scores": [
+          0.28795,
+          0.21755,
+          0.084797
+        ],
+        "palette_scores": [
+          0.470234,
+          0.130981,
+          0.123518
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T12",
+      "case_type": "complex",
+      "questionnaire": {
+        "personality": [
+          "творческая",
+          "смелая"
+        ],
+        "interests": [
+          "рисование",
+          "соревнования"
+        ],
+        "favorite_colors": [
+          "серый",
+          "мятный"
+        ],
+        "birth_date": "2004-02-29"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_04",
+          "ARCH_05"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_12"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_12",
+        "rationale": "Творческий и соревновательный профиль; корректная високосная дата."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_05",
+          "ARCH_04",
+          "ARCH_06"
+        ],
+        "archetype_names": [
+          "Забияка",
+          "Мечтатель",
+          "Обнимака"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_12",
+          "PAL_03",
+          "PAL_04"
+        ],
+        "palette_names": [
+          "Грозовая мята",
+          "Мятный сад",
+          "Вечернее небо"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_12"
+        ],
+        "queries": {
+          "archetype": "творчество смелость рисование соревнования",
+          "superpower": "творчество смелость рисование соревнования",
+          "palette": "серый мятный",
+          "eye_color": "серый мятный",
+          "appearance_detail": "творчество смелость рисование соревнования"
+        },
+        "archetype_scores": [
+          0.367491,
+          0.213342,
+          0.043388
+        ],
+        "palette_scores": [
+          0.463622,
+          0.284344,
+          0.137837
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T13",
+      "case_type": "complex",
+      "questionnaire": {
+        "wishes": "Вечно придумывает сюжеты для своих героев, может часами сидеть за мольбертом, живёт в мире выдуманных историй.",
+        "favorite_colors": [
+          "лиловый",
+          "пудровый"
+        ],
+        "zodiac_sign": "Водолей"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_04"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_01"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_11",
+        "rationale": "Свободный текст без прямого названия архетипа, перефразированные цвета."
+      },
+      "actual": {
+        "archetype_status": "no_match",
+        "archetype_ids": [],
+        "archetype_names": [],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_01",
+          "PAL_05",
+          "PAL_09"
+        ],
+        "palette_names": [
+          "Лавандовое облако",
+          "Клубничное молоко",
+          "Ягодный взрыв"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_11"
+        ],
+        "queries": {
+          "archetype": "вечно придумывает сюжеты героев часами сидеть мольбертом живет мире выдуманных историй",
+          "superpower": "вечно придумывает сюжеты героев часами сидеть мольбертом живет мире выдуманных историй",
+          "palette": "сиреневый розовый",
+          "eye_color": "сиреневый розовый",
+          "appearance_detail": "вечно придумывает сюжеты героев часами сидеть мольбертом живет мире выдуманных историй"
+        },
+        "archetype_scores": [],
+        "palette_scores": [
+          0.515561,
+          0.123808,
+          0.08635
+        ]
+      },
+      "archetype_hit_at_3": 0,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": false,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": false,
+      "errors": [
+        "Эталонный архетип отсутствует в Top 3.",
+        "archetype: статус no_match вместо ok."
+      ]
+    },
+    {
+      "id": "T14",
+      "case_type": "complex",
+      "questionnaire": {
+        "personality": [
+          "добрая",
+          "эмпатичная"
+        ],
+        "interests": [
+          "поддержка",
+          "забота"
+        ],
+        "favorite_colors": [
+          "розовый",
+          "молочный"
+        ],
+        "avoid_colors": [
+          "красный"
+        ],
+        "birth_date": "2003-05-21"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_06",
+          "ARCH_10"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_01",
+          "PAL_03",
+          "PAL_11"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_03",
+        "rationale": "Близкие архетипы; красный запрещён, включая красный внутри палитры."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_06",
+          "ARCH_10",
+          "ARCH_03"
+        ],
+        "archetype_names": [
+          "Обнимака",
+          "Хранитель",
+          "Ворчун"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_01",
+          "PAL_03",
+          "PAL_11"
+        ],
+        "palette_names": [
+          "Лавандовое облако",
+          "Мятный сад",
+          "Персиковый рассвет"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_03"
+        ],
+        "queries": {
+          "archetype": "доброта эмпатия поддержка забота",
+          "superpower": "доброта эмпатия поддержка забота",
+          "palette": "розовый молочный",
+          "eye_color": "розовый молочный",
+          "appearance_detail": "доброта эмпатия поддержка забота"
+        },
+        "archetype_scores": [
+          0.506435,
+          0.193046,
+          0.140914
+        ],
+        "palette_scores": [
+          0.363962,
+          0.127162,
+          0.09443
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T15",
+      "case_type": "complex",
+      "questionnaire": {
+        "wishes": "В компании обычно отпускает колкие реплики, но близких никогда не бросает. Хочется смешной подарок.",
+        "personality": [
+          "преданная"
+        ],
+        "favorite_colors": [
+          "чёрный",
+          "белый"
+        ],
+        "zodiac_sign": "Близнецы"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_03",
+          "ARCH_10"
+        ],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_10"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_03",
+        "rationale": "Ирония выражена косвенно, есть конкурирующий мотив верности."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_10",
+          "ARCH_05",
+          "ARCH_03"
+        ],
+        "archetype_names": [
+          "Хранитель",
+          "Забияка",
+          "Ворчун"
+        ],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_10",
+          "PAL_08",
+          "PAL_12"
+        ],
+        "palette_names": [
+          "Чёрно-белый характер",
+          "Океанская пена",
+          "Грозовая мята"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_03"
+        ],
+        "queries": {
+          "archetype": "верность компании отпускает колкие реплики близких бросает юмор подарок",
+          "superpower": "верность компании отпускает колкие реплики близких бросает юмор подарок",
+          "palette": "черный белый",
+          "eye_color": "черный белый",
+          "appearance_detail": "верность компании отпускает колкие реплики близких бросает юмор подарок"
+        },
+        "archetype_scores": [
+          0.148783,
+          0.081817,
+          0.080097
+        ],
+        "palette_scores": [
+          0.476101,
+          0.134309,
+          0.121456
+        ]
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T16",
+      "case_type": "edge",
+      "questionnaire": {},
+      "expected": {
+        "archetype_status": "insufficient_data",
+        "relevant_archetype_ids": [],
+        "palette_status": "insufficient_data",
+        "relevant_palette_ids": [],
+        "zodiac_status": "insufficient_data",
+        "zodiac_id": null,
+        "rationale": "Вся анкета пуста, не подбирать случайные данные."
+      },
+      "actual": {
+        "archetype_status": "insufficient_data",
+        "archetype_ids": [],
+        "archetype_names": [],
+        "palette_status": "insufficient_data",
+        "palette_ids": [],
+        "palette_names": [],
+        "zodiac_status": "insufficient_data",
+        "zodiac_ids": [],
+        "queries": {
+          "archetype": "",
+          "superpower": "",
+          "palette": "",
+          "eye_color": "",
+          "appearance_detail": ""
+        },
+        "archetype_scores": [],
+        "palette_scores": []
+      },
+      "archetype_hit_at_3": null,
+      "palette_hit_at_3": null,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T17",
+      "case_type": "edge",
+      "questionnaire": {
+        "favorite_colors": [
+          "голубой"
+        ],
+        "birth_date": "2004-02-18"
+      },
+      "expected": {
+        "archetype_status": "insufficient_data",
+        "relevant_archetype_ids": [],
+        "palette_status": "ok",
+        "relevant_palette_ids": [
+          "PAL_08"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_11",
+        "rationale": "Только цвет и дата; знак на границе, архетип неизвестен."
+      },
+      "actual": {
+        "archetype_status": "insufficient_data",
+        "archetype_ids": [],
+        "archetype_names": [],
+        "palette_status": "ok",
+        "palette_ids": [
+          "PAL_08"
+        ],
+        "palette_names": [
+          "Океанская пена"
+        ],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_11"
+        ],
+        "queries": {
+          "archetype": "",
+          "superpower": "",
+          "palette": "голубой",
+          "eye_color": "голубой",
+          "appearance_detail": ""
+        },
+        "archetype_scores": [],
+        "palette_scores": [
+          0.286489
+        ]
+      },
+      "archetype_hit_at_3": null,
+      "palette_hit_at_3": 1,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T18",
+      "case_type": "edge",
+      "questionnaire": {
+        "personality": [
+          "квазипротокол"
+        ],
+        "favorite_colors": [
+          "ультракварц"
+        ],
+        "birth_date": "2003-02-30"
+      },
+      "expected": {
+        "archetype_status": "no_match",
+        "relevant_archetype_ids": [],
+        "palette_status": "no_match",
+        "relevant_palette_ids": [],
+        "zodiac_status": "invalid_input",
+        "zodiac_id": null,
+        "rationale": "Неизвестные термины и несуществующая дата."
+      },
+      "actual": {
+        "archetype_status": "no_match",
+        "archetype_ids": [],
+        "archetype_names": [],
+        "palette_status": "no_match",
+        "palette_ids": [],
+        "palette_names": [],
+        "zodiac_status": "invalid_input",
+        "zodiac_ids": [],
+        "queries": {
+          "archetype": "квазипротокол",
+          "superpower": "квазипротокол",
+          "palette": "ультракварц",
+          "eye_color": "ультракварц",
+          "appearance_detail": "квазипротокол"
+        },
+        "archetype_scores": [],
+        "palette_scores": []
+      },
+      "archetype_hit_at_3": null,
+      "palette_hit_at_3": null,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T19",
+      "case_type": "edge",
+      "questionnaire": {
+        "personality": [
+          "спокойная"
+        ],
+        "favorite_colors": [
+          "розовый"
+        ],
+        "avoid_colors": [
+          "розовая"
+        ],
+        "birth_date": "2004-03-21",
+        "zodiac_sign": "Рыбы"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_02"
+        ],
+        "palette_status": "conflict",
+        "relevant_palette_ids": [],
+        "zodiac_status": "conflict",
+        "zodiac_id": null,
+        "rationale": "Явное противоречие цветов после нормализации и несовпадение знака с датой."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_02",
+          "ARCH_10",
+          "ARCH_07"
+        ],
+        "archetype_names": [
+          "Тихоня",
+          "Хранитель",
+          "Мудрец"
+        ],
+        "palette_status": "conflict",
+        "palette_ids": [],
+        "palette_names": [],
+        "zodiac_status": "conflict",
+        "zodiac_ids": [],
+        "queries": {
+          "archetype": "спокойствие",
+          "superpower": "спокойствие",
+          "palette": "розовый",
+          "eye_color": "розовый",
+          "appearance_detail": "спокойствие"
+        },
+        "archetype_scores": [
+          0.271828,
+          0.176809,
+          0.16838
+        ],
+        "palette_scores": []
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": null,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T20",
+      "case_type": "edge",
+      "questionnaire": {
+        "personality": [
+          "любознательная"
+        ],
+        "interests": [
+          "загадки",
+          "знания"
+        ],
+        "favorite_colors": [
+          "серый"
+        ],
+        "avoid_colors": [
+          "чёрный",
+          "синий",
+          "фиолетовый"
+        ],
+        "birth_date": "2004-12-22"
+      },
+      "expected": {
+        "archetype_status": "ok",
+        "relevant_archetype_ids": [
+          "ARCH_07"
+        ],
+        "palette_status": "no_match",
+        "relevant_palette_ids": [],
+        "zodiac_status": "ok",
+        "zodiac_id": "ZOD_10",
+        "rationale": "Все серые палитры каталога содержат хотя бы один запрещённый цвет; граница Козерога."
+      },
+      "actual": {
+        "archetype_status": "ok",
+        "archetype_ids": [
+          "ARCH_07",
+          "ARCH_08",
+          "ARCH_04"
+        ],
+        "archetype_names": [
+          "Мудрец",
+          "Непоседа",
+          "Мечтатель"
+        ],
+        "palette_status": "no_match",
+        "palette_ids": [],
+        "palette_names": [],
+        "zodiac_status": "ok",
+        "zodiac_ids": [
+          "ZOD_10"
+        ],
+        "queries": {
+          "archetype": "любознательность загадки знания",
+          "superpower": "любознательность загадки знания",
+          "palette": "серый",
+          "eye_color": "серый",
+          "appearance_detail": "любознательность загадки знания"
+        },
+        "archetype_scores": [
+          0.503443,
+          0.083115,
+          0.041359
+        ],
+        "palette_scores": []
+      },
+      "archetype_hit_at_3": 1,
+      "palette_hit_at_3": null,
+      "zodiac_correct": true,
+      "status_checks": {
+        "archetype": true,
+        "palette": true,
+        "zodiac": true
+      },
+      "invariants": {
+        "power_compatibility": true,
+        "palette_avoidance": true,
+        "eye_avoidance": true,
+        "unique_detail_slots": true,
+        "status_items_consistent": true,
+        "top_k_limit": true,
+        "score_order": true,
+        "positive_scores": true
+      },
+      "passed": true,
+      "errors": []
+    }
+  ]
+}
