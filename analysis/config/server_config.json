@@ -1,0 +1,17 @@
+{
+  "model_version": "openai/gpt-oss-20b",
+  "weights_url": "https://huggingface.co/openai/gpt-oss-20b",
+  "license": "Apache 2.0",
+  "purchase_cost": 1500,
+  "amortization_months": 36,
+  "electricity_monthly": 30,
+  "hosting_monthly": 50,
+  "maintenance_monthly": 0,
+  "external_services_monthly": 0,
+  "hours_per_month": 720,
+  "parallel_requests": 1,
+  "avg_seconds_per_request": 3.0,
+  "failure_rate": 0.05,
+  "currency": "USD",
+  "assumptions": true
+}

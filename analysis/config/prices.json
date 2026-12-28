@@ -1,0 +1,26 @@
+{
+  "amazon/nova-lite-v1": {
+    "input_per_1m": 0.06,
+    "output_per_1m": 0.24,
+    "cached_per_1m": 0.015,
+    "currency": "USD",
+    "source_url": "https://aws.amazon.com/bedrock/pricing/",
+    "checked_at": "2026-12-28"
+  },
+  "claude-haiku-5-5": {
+    "input_per_1m": 0.10,
+    "output_per_1m": 0.50,
+    "cached_per_1m": 0.01,
+    "currency": "USD",
+    "source_url": "https://www.anthropic.com/pricing",
+    "checked_at": "2026-12-28"
+  },
+  "openai/gpt-oss-20b": {
+    "input_per_1m": 0.017,
+    "output_per_1m": 0.085,
+    "cached_per_1m": 0.0085,
+    "currency": "USD",
+    "source_url": "https://openrouter.ai/openai/gpt-oss-20b",
+    "checked_at": "2026-12-28"
+  }
+}

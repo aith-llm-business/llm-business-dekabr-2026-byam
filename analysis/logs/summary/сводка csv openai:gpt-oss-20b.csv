@@ -1,0 +1,2 @@
+﻿model,n,solved,errors,calls,seconds_missing,seconds_p50,seconds_p90,seconds_p95,input_missing,input_p50,input_p90,input_p95,output_missing,output_p50,output_p90,output_p95,tokens_missing,tokens_p50,tokens_p90,tokens_p95,cost_missing
+openai/gpt-oss-20b,20,18,1,14,0,1.20625,9.63917,12.41492,0,303.0,316.4,320.15,0,573.5,1016.8,1038.3,0,871.0,1324.7,1353.55,0
