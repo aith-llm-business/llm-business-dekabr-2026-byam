@@ -1,0 +1,6 @@
+{
+  "tasks_per_month": 100,
+  "fixed_monthly_costs": 0,
+  "currency": "USD",
+  "assumptions": "tasks_per_month = 100 — допущение, в чекпоинте 1 явной нагрузки нет"
+}

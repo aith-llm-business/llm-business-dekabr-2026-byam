@@ -1,0 +1,2 @@
+﻿model,n,solved,errors,calls,seconds_missing,seconds_p50,seconds_p90,seconds_p95,input_missing,input_p50,input_p90,input_p95,output_missing,output_p50,output_p90,output_p95,tokens_missing,tokens_p50,tokens_p90,tokens_p95,cost_missing
+claude-haiku-5-5,20,18,1,14,0,4.44575,5.42389,5.54844,0,338.0,345.2,347.05,0,689.5,914.3,1043.0,0,1032.5,1260.0,1377.5,14

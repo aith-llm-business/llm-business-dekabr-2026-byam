@@ -1,0 +1,2 @@
+﻿model,n,solved,errors,calls,seconds_missing,seconds_p50,seconds_p90,seconds_p95,input_missing,input_p50,input_p90,input_p95,output_missing,output_p50,output_p90,output_p95,tokens_missing,tokens_p50,tokens_p90,tokens_p95,cost_missing
+amazon/nova-lite-v1,20,19,0,14,0,2.26975,2.9512,3.10632,0,333.0,340.3,343.1,0,215.5,270.6,303.1,0,549.0,613.0,640.15,0
