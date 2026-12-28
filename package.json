@@ -1,0 +1,13 @@
+{
+  "name": "byam",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild web/app.jsx --bundle --minify --outfile=static/app.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

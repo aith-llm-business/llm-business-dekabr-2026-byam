@@ -1,0 +1,9 @@
+*
+!requirements.txt
+!src
+!data
+!static
+!tests
+!tests/test_cases.json
+!*.py
+**/__pycache__

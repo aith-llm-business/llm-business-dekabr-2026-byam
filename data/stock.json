@@ -1,0 +1,278 @@
+[
+  {
+    "id": "Y_01",
+    "name": "Пряжа «Лавандовое облако»",
+    "palette": "PAL_01",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "сиреневый",
+        "hex": "#B8A2DA"
+      },
+      {
+        "name": "розовый",
+        "hex": "#EFB5CD"
+      },
+      {
+        "name": "молочный",
+        "hex": "#F9EEDF"
+      }
+    ]
+  },
+  {
+    "id": "Y_02",
+    "name": "Пряжа «Солнечный абрикос»",
+    "palette": "PAL_02",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "жёлтый",
+        "hex": "#F4CE63"
+      },
+      {
+        "name": "оранжевый",
+        "hex": "#EE954F"
+      },
+      {
+        "name": "персиковый",
+        "hex": "#F5BB9A"
+      }
+    ]
+  },
+  {
+    "id": "Y_03",
+    "name": "Пряжа «Мятный сад»",
+    "palette": "PAL_03",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "мятный",
+        "hex": "#A8D9C5"
+      },
+      {
+        "name": "зелёный",
+        "hex": "#83A889"
+      },
+      {
+        "name": "молочный",
+        "hex": "#F3E8D6"
+      }
+    ]
+  },
+  {
+    "id": "Y_04",
+    "name": "Пряжа «Вечернее небо»",
+    "palette": "PAL_04",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "синий",
+        "hex": "#344B79"
+      },
+      {
+        "name": "фиолетовый",
+        "hex": "#74619C"
+      },
+      {
+        "name": "серый",
+        "hex": "#A8B1C2"
+      }
+    ]
+  },
+  {
+    "id": "Y_05",
+    "name": "Пряжа «Клубничное молоко»",
+    "palette": "PAL_05",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "розовый",
+        "hex": "#F0B3C1"
+      },
+      {
+        "name": "молочный",
+        "hex": "#FFF0E1"
+      },
+      {
+        "name": "красный",
+        "hex": "#D85E70"
+      }
+    ]
+  },
+  {
+    "id": "Y_06",
+    "name": "Пряжа «Кофейный плед»",
+    "palette": "PAL_06",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "коричневый",
+        "hex": "#8D6249"
+      },
+      {
+        "name": "бежевый",
+        "hex": "#D6BCA3"
+      },
+      {
+        "name": "карамельный",
+        "hex": "#C58E62"
+      }
+    ]
+  },
+  {
+    "id": "Y_07",
+    "name": "Пряжа «Лесная тропа»",
+    "palette": "PAL_07",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "зелёный",
+        "hex": "#516B50"
+      },
+      {
+        "name": "оливковый",
+        "hex": "#8C9962"
+      },
+      {
+        "name": "коричневый",
+        "hex": "#9B7056"
+      }
+    ]
+  },
+  {
+    "id": "Y_08",
+    "name": "Пряжа «Океанская пена»",
+    "palette": "PAL_08",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "голубой",
+        "hex": "#8BBEDA"
+      },
+      {
+        "name": "бирюзовый",
+        "hex": "#55B7B3"
+      },
+      {
+        "name": "белый",
+        "hex": "#F7F9F5"
+      }
+    ]
+  },
+  {
+    "id": "Y_09",
+    "name": "Пряжа «Ягодный взрыв»",
+    "palette": "PAL_09",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "розовый",
+        "hex": "#DE739F"
+      },
+      {
+        "name": "фиолетовый",
+        "hex": "#8251A8"
+      },
+      {
+        "name": "красный",
+        "hex": "#C63F64"
+      }
+    ]
+  },
+  {
+    "id": "Y_10",
+    "name": "Пряжа «Чёрно-белый характер»",
+    "palette": "PAL_10",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "чёрный",
+        "hex": "#303035"
+      },
+      {
+        "name": "белый",
+        "hex": "#F5F3ED"
+      },
+      {
+        "name": "серый",
+        "hex": "#8C8D95"
+      }
+    ]
+  },
+  {
+    "id": "Y_11",
+    "name": "Пряжа «Персиковый рассвет»",
+    "palette": "PAL_11",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "персиковый",
+        "hex": "#F3B89D"
+      },
+      {
+        "name": "розовый",
+        "hex": "#E8A6B4"
+      },
+      {
+        "name": "жёлтый",
+        "hex": "#F5DC90"
+      }
+    ]
+  },
+  {
+    "id": "Y_12",
+    "name": "Пряжа «Грозовая мята»",
+    "palette": "PAL_12",
+    "available": true,
+    "category": "yarn",
+    "colors": [
+      {
+        "name": "мятный",
+        "hex": "#9ED4BE"
+      },
+      {
+        "name": "серый",
+        "hex": "#777F88"
+      },
+      {
+        "name": "чёрный",
+        "hex": "#343C43"
+      }
+    ]
+  },
+  {
+    "id": "A0",
+    "name": "Паспорт монстрика",
+    "category": "extra",
+    "available": true
+  },
+  {
+    "id": "A1",
+    "name": "Открытка",
+    "category": "extra",
+    "available": true
+  },
+  {
+    "id": "A2",
+    "name": "Браслет",
+    "category": "extra",
+    "available": true
+  },
+  {
+    "id": "A3",
+    "name": "Ароматическая свеча",
+    "category": "extra",
+    "available": false
+  }
+]
